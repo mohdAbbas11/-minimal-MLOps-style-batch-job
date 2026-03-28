@@ -1,0 +1,15 @@
+2026-03-28 16:13:24,026 - INFO - Job started. Log file: run.log
+2026-03-28 16:13:24,026 - INFO - Loading config from config.yaml
+2026-03-28 16:13:24,028 - INFO - Config loaded + validated (seed=42, window=5, version='v1')
+2026-03-28 16:13:24,028 - INFO - Loading dataset from data.csv
+2026-03-28 16:13:24,029 - ERROR - Job failed with exception: Missing input file: data.csv
+2026-03-28 16:13:24,029 - INFO - Job ended with status: error
+2026-03-28 16:14:15,408 - INFO - Job started. Log file: run.log
+2026-03-28 16:14:15,408 - INFO - Loading config from config.yaml
+2026-03-28 16:14:15,409 - INFO - Config loaded + validated (seed=42, window=5, version='v1')
+2026-03-28 16:14:15,409 - INFO - Loading dataset from data.csv
+2026-03-28 16:14:15,424 - INFO - Rows loaded: 10000
+2026-03-28 16:14:15,426 - INFO - Computing rolling mean...
+2026-03-28 16:14:15,427 - INFO - Generating binary signal...
+2026-03-28 16:14:15,428 - INFO - Metrics summary: rows_processed=10000, signal_rate=0.5074, latency_ms=22
+2026-03-28 16:14:15,429 - INFO - Job ended successfully.
